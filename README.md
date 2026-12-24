@@ -1,8 +1,8 @@
 # Bytes Are Strokes: Sadboy kun at the Wisp Open
 
-![make.fun](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7.svg)
-![rank](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/iqbalrebel27/wisp-card-1225/rank.svg)
-![reward](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/iqbalrebel27/wisp-card-1225/reward.svg)
+[![make.fun](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7)
+[![rank](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/iqbalrebel27/wisp-card-1225/rank.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7)
+[![reward](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/iqbalrebel27/wisp-card-1225/reward.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7)
 
 A single 1024×1024 golf card for the Wisp Open, drawn programmatically
 (PIL) so every name and number is exact. Sadboy kun played all ten
